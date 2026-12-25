@@ -4,17 +4,17 @@
 
 I have **4+ years of experience** building production web applications across the interface, backend services, and data model. At Spacez, I contribute across **Spacez and Spacez PMS (Product Management Systems)**, with end-to-end ownership spanning 55+ PMS modules, architecture, backend services, web interfaces, the shared design system, and Android delivery.
 
-I also built **[Orange](https://portfolio-nextjs-zeta-eight.vercel.app/work/orange)**, a multifunctional money management app with Flutter and a NestJS/MongoDB backend.
+I also built **[Orange](https://www.karthiq.in/work/orange)**, a multifunctional money management app with Flutter and a NestJS/MongoDB backend.
 
-**[Portfolio & case studies](https://portfolio-nextjs-zeta-eight.vercel.app/) · [SDE résumé](https://portfolio-nextjs-zeta-eight.vercel.app/resume.pdf) · [Fintech résumé](https://portfolio-nextjs-zeta-eight.vercel.app/resume-fintech.pdf) · [LinkedIn](https://www.linkedin.com/in/karthik-thedeveloperdot) · [Email](mailto:karthikk7293@gmail.com)**
+**[Portfolio & case studies](https://www.karthiq.in/) · [Résumé](https://www.karthiq.in/resume) · [LinkedIn](https://www.linkedin.com/in/karthik-thedeveloperdot) · [Email](mailto:karthikk7293@gmail.com)**
 
 ## Professional work
 
 | Product                                                                                 | My contribution                                                                                                           | Main technologies                                                   |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [Spacez & Spacez PMS (Product Management Systems)](https://portfolio-nextjs-zeta-eight.vercel.app/work/spacez-pms) | End-to-end development across 55+ PMS modules: bookings, calendar, pricing, operations, finance, media, communications, owner/franchise portals, and Android delivery; architecture, backend, frontend, and shared design system | Next.js, TypeScript, Firebase, Zustand, Capacitor, Claude API |
-| [Spacez.co](https://portfolio-nextjs-zeta-eight.vercel.app/work/spacez)                 | Website redesign, booking/add-on flows, Razorpay payments, pricing/coupons, and funnel analytics                          | Next.js, TypeScript, Firebase, Tailwind, Razorpay                   |
-| [IndianCashback](https://portfolio-nextjs-zeta-eight.vercel.app/work/indiancashback)    | Frontend/backend redesign, schema changes, Redis caching, Meilisearch, and admin workflows                                | Next.js, NestJS, React, Express, MongoDB, Redis, Meilisearch        |
+| [Spacez & Spacez PMS (Product Management Systems)](https://www.karthiq.in/work/spacez-pms) | End-to-end development across 55+ PMS modules: bookings, calendar, pricing, operations, finance, media, communications, owner/franchise portals, and Android delivery; architecture, backend, frontend, and shared design system | Next.js, TypeScript, Firebase, Zustand, Capacitor, Claude API |
+| [Spacez.co](https://www.karthiq.in/work/spacez)                 | Website redesign, booking/add-on flows, Razorpay payments, pricing/coupons, and funnel analytics                          | Next.js, TypeScript, Firebase, Tailwind, Razorpay                   |
+| [IndianCashback](https://www.karthiq.in/work/indiancashback)    | Frontend/backend redesign, schema changes, Redis caching, Meilisearch, and admin workflows                                | Next.js, NestJS, React, Express, MongoDB, Redis, Meilisearch        |
 | ICB Wallet                                                                              | Virtual wallet and card workflows using the InstantPay bank API                                                           | Next.js, NestJS, MongoDB                                            |
 | EnConnect                                                                               | Multi-tenant business profiles, tiered templates, and role-based admin panels                                             | React, Express, MongoDB                                             |
 
@@ -22,7 +22,7 @@ The portfolio describes my professional contributions at a high level. Employer 
 
 ## Featured personal product · Orange
 
-**[Orange — money management app](https://portfolio-nextjs-zeta-eight.vercel.app/work/orange)** brings personal spending and shared expenses together. I built the Flutter app and NestJS backend, including:
+**[Orange — money management app](https://www.karthiq.in/work/orange)** brings personal spending and shared expenses together. I built the Flutter app and NestJS backend, including:
 
 - Expense tracking, equal/percentage/custom splits, and local drafts with Hive.
 - Friends, groups, event budgets, balances, and settlement records.
@@ -33,7 +33,7 @@ Engineering work includes integer minor-unit money calculations, split rounding,
 
 **Flutter · Dart · NestJS · MongoDB · Dio · Hive · Gemini**
 
-Source is private. **[Read the case study](https://portfolio-nextjs-zeta-eight.vercel.app/work/orange)** for the product scope and engineering decisions.
+Source is private. **[Read the case study](https://www.karthiq.in/work/orange)** for the product scope and engineering decisions.
 
 ## Experience
 
